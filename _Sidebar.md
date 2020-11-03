@@ -1,6 +1,6 @@
 ### Navigation
 ***
-* [Home](http://)
+* [Home](/YafeiJin/bl_iot_sdk/Home)
 * [SDK](http://)
 * [QuickStart](http://)
 * [WiFi](http://)
