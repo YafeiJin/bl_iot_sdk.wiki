@@ -4,7 +4,7 @@
 * [SDK](/YafeiJin/bl_iot_sdk/wiki/SDK)
 * [QuickStart](/YafeiJin/bl_iot_sdk/wiki/QuickStart)
 * [WiFi](/YafeiJin/bl_iot_sdk/wiki/WiFi)
-* [BLE](/YafeiJin/bl_iot_sdk/wiki/SDK/BLE)
+* [BLE](/YafeiJin/bl_iot_sdk/wiki/BLE)
 * [BLE Mesh](/YafeiJin/bl_iot_sdk/wiki/BLEMesh)
 * [Device](/YafeiJin/bl_iot_sdk/wiki/Device)
 * [Misc](/YafeiJin/bl_iot_sdk/wiki/Misc)
