@@ -1,14 +1,14 @@
 ### Navigation
 ***
 * [Home](http://)
-* [General](http://)
 * [SDK](http://)
 * [QuickStart](http://)
+* [Wifi](http://)
+* [Ble](http://)
+* [Mesh](http://)
+* [Device](http://)
+* [Misc](http://)
 * [FAQ](http://)
-* [Sample1](http://)
-* [Sample2](http://)
-* [Sample3](http://)
-* [Sample4](http://)
 
 ### Contact us
 ***
