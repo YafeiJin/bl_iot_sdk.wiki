@@ -1,1 +1,1 @@
-Status
+_Persisting in doing the right and difficult things_
