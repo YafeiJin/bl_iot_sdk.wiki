@@ -3,7 +3,7 @@
 * [Home](http://)
 * [General](http://)
 * [SDK](http://)
-* [Quick Start](http://)
+* [QuickStart](http://)
 * [FAQ](http://)
 * [Sample1](http://)
 * [Sample2](http://)
