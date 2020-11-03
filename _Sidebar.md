@@ -5,7 +5,7 @@
 * [QuickStart](http://)
 * [WiFi](http://)
 * [BLE](http://)
-* [Ble Mesh](http://)
+* [BLE Mesh](http://)
 * [Device](http://)
 * [Misc](http://)
 * [FAQ](http://)
